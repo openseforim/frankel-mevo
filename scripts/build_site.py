@@ -122,6 +122,7 @@ def fmt_he(text, stem_for_calls):
 
 def fmt_en(text):
     text = e(text, quote=False)
+    text = re.sub(r"\*([^*\n]+)\*", r"<i>\1</i>", text)
     text = re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', text)
     text = re.sub(r"\{(\d{1,2})\}", r'<sup class="fn" id="fnref-\1"><a href="#fn-\1">\1</a></sup>', text)
     return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)

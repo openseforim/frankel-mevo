@@ -22,6 +22,9 @@ PARTS = {
     1: ("The author's foreword",
         "How the Venice text is cited, the Leiden manuscript, and a disappointment at Erfurt",
         ["p012", "p013"]),
+    2: ("The opening and Chapter One",
+        "The four streams of the Oral Torah; the nation in the Land of Israel and the places of the academies",
+        ["p014", "p015", "p016", "p017", "p018", "p019", "p020", "p021", "p022", "p023", "p024", "p025"]),
 }
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -53,7 +56,7 @@ in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-mevo", "order": 36, "kind": "translation",
         "title": "Zacharias Frankel, *Mevo ha-Yerushalmi*", "short_title": "*Mevo ha-Yerushalmi*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · foreword (pilot)",
+        "status_label": "In progress · foreword and Chapter One",
         "start": "part-01.html", "start_label": "The author's foreword",
         "summary": "The first modern introduction to the Jerusalem Talmud, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Breslau 1870; Potsdam scan", "scan_url": "https://digital.ub.uni-potsdam.de/content/titleinfo/320753"},
