@@ -56,12 +56,19 @@ def read_blocks(path):
     return blocks
 
 
+def split_spec(spec):
+    """'p043' -> ('p043', '', 0); 'p043-1' -> the page up to its 1st heading; 'p043+1' -> from its 1st heading."""
+    m = re.match(r"(p\d{3})(?:([+-])(\d+))?$", spec)
+    return m.group(1), m.group(2) or "", int(m.group(3) or 0)
+
+
 def parse_pages(stems):
     """Units (('h'|'p', text)) and footnotes ((page stem, number, text)) of a run of checked pages."""
     units, notes, para = [], [], []
     call = re.compile(r"(?<=[א-ת׳״'\")])\s?(\d{1,2})\)")
     nonlocal_seq = [0]  # the print numbers notes per page; the reader numbers them through the part
-    for stem in stems:
+    for spec in stems:
+        stem, mode, kth = split_spec(spec)
         local = {}
         lines = (ROOT / "data" / "he" / f"{stem}.txt").read_text(encoding="utf-8").splitlines()
         if lines and lines[0].startswith("@"):
@@ -70,6 +77,11 @@ def parse_pages(stems):
         if "---" in [l.strip() for l in lines]:
             k = [l.strip() for l in lines].index("---")
             body, fn = lines[:k], lines[k + 1:]
+        if mode:
+            # a part that ends or begins at the kth heading ('# ' line) of the page
+            heads = [i for i, l in enumerate(body) if l.strip().startswith("# ")]
+            cut = heads[kth - 1]
+            body = body[:cut] if mode == "-" else [""] + body[cut:]
         first = True
         for l in body:
             s = l.strip()
@@ -96,9 +108,12 @@ def parse_pages(stems):
             m = re.match(r"^(\d+)\)\s*(.*)", s)
             if m:
                 if m.group(1) not in local:
+                    if mode:  # the call is in the other half of a split page
+                        cur = None
+                        continue
                     sys.exit(f"{stem}: footnote {m.group(1)} has no call in the text")
                 cur = [stem, str(local[m.group(1)]), m.group(2)]; notes.append(cur)
-            elif cur and s:
+            elif cur and s and mode != "+":
                 cur[2] += " " + s
     if para:
         units.append(("p", " ".join(para)))
@@ -136,7 +151,7 @@ def part_page(num):
     warn = json.loads((ROOT / "data" / "en" / f"part-{num:02d}.notes.json").read_text(encoding="utf-8"))
     if len(units) != len(en) or len(notes) != len(fn_en):
         sys.exit(f"part {num}: Hebrew {len(units)} units / {len(notes)} footnotes, English {len(en)} / {len(fn_en)}")
-    for stem in stems:
+    for stem in dict.fromkeys(split_spec(s)[0] for s in stems):
         if not (DOCS / "scans" / f"{stem}.jpg").exists():
             sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py")
     rows, cur = [], None
@@ -160,7 +175,7 @@ def part_page(num):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
                           f' — {e(v["note"], quote=False)}</li>' for k, v in warn.items())
-    pages = ", ".join(page_label(s) for s in stems)
+    pages = ", ".join(page_label(s) for s in dict.fromkeys(split_spec(x)[0] for x in stems))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>

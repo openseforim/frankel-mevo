@@ -28,6 +28,9 @@ PARTS = {
     3: ("Chapter Two (part 1): Pronunciation and expressions",
         "Syriac and Greek in the Yerushalmi; Galilean pronunciation; alphabetical glossary of Yerushalmi expressions",
         ["p026", "p027", "p028", "p029", "p030", "p031", "p032", "p033", "p034", "p035", "p036", "p037", "p038"]),
+    4: ("Chapter Two (part 2): The style of the Yerushalmi",
+        "Idiomatic formulas and constructions of the Yerushalmi; contrasts with Bavli style; orthographic notes",
+        ["p039", "p040", "p041", "p042", "p043", "p044", "p045", "p046", "p047", "p048", "p049-1"]),
 }
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -59,7 +62,7 @@ in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-mevo", "order": 36, "kind": "translation",
         "title": "Zacharias Frankel, *Mevo ha-Yerushalmi*", "short_title": "*Mevo ha-Yerushalmi*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · foreword, Chapter One, and Chapter Two (part 1)",
+        "status_label": "In progress · foreword, Chapter One, and Chapter Two",
         "start": "part-01.html", "start_label": "The author's foreword",
         "summary": "The first modern introduction to the Jerusalem Talmud, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Breslau 1870; Potsdam scan", "scan_url": "https://digital.ub.uni-potsdam.de/content/titleinfo/320753"},
