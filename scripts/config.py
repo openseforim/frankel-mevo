@@ -7,7 +7,7 @@ SUBTITLE = "Introduction to the Jerusalem Talmud, with an English translation pa
 EDITION = "Breslau 1870"
 SCAN_NAME = "the Potsdam scan"
 NOTES_HEAD = "Frankel's notes"
-REST = "Chapter Four (introduction, pp. 53b–55b, and closing note on names, pp. 131b–132a; the alphabetical lexicon of the amoraim, pp. 55b–131b, is deferred for now), Chapter Five (commentators, editions, and manuscripts), and the additions"
+REST = "Chapter Five (part 2: printed editions and manuscripts, pp. 138b–143a), the additions (pp. 143b–148b), and the errata (p. 158b); the alphabetical lexicon of Chapter Four (pp. 55b–131b) is deferred for now"
 
 # page files are the pages of the Potsdam PDF (file pNNN = PDF page NNN; page 1 is the library's cover sheet).
 # The Potsdam viewer has no stable page address that could be checked, so the link goes to the title record.
@@ -46,6 +46,12 @@ PARTS = {
     9: ("Chapter Three (part 5): Aggadot of the Yerushalmi and the Bavli",
         "Character of Yerushalmi aggadah; medical passages, folk tales, and later midrashic expansions in Genesis Rabbah and Yalkut",
         ["p110+1", "p111", "p112", "p113", "p114", "p115", "p116", "p117", "p118", "p119-1"]),
+    10: ("Chapter Four: Order of the Amoraim (introduction and closing note on names)",
+        "Rules for amoraic chronology and generations (pp. 53b–55b) and closing note on Hebrew, Greek, Roman, and Syriac names (pp. 131b–132a); alphabetical lexicon (pp. 55b–131b) deferred",
+        ["p119+1", "p120", "p121", "p122", "p123-1", "p275", "p276-1"]),
+    11: ("Chapter Five (part 1): Commentators and textual quality of the Yerushalmi",
+        "Reception among the Geonim and Rishonim; commentators on the Yerushalmi; scribal corruptions and how to emend them",
+        ["p276+1", "p277", "p278", "p279", "p280", "p281", "p282", "p283", "p284", "p285", "p286", "p287", "p288", "p289-1"]),
 }
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -78,7 +84,7 @@ in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-mevo", "order": 36, "kind": "translation",
         "title": "Zacharias Frankel, *Mevo ha-Yerushalmi*", "short_title": "*Mevo ha-Yerushalmi*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · foreword and Chapters One–Three",
+        "status_label": "In progress · foreword, Chapters One–Four (lexicon deferred), and Chapter Five (part 1)",
         "start": "part-01.html", "start_label": "The author's foreword",
         "summary": "The first modern introduction to the Jerusalem Talmud, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Breslau 1870; Potsdam scan", "scan_url": "https://digital.ub.uni-potsdam.de/content/titleinfo/320753"},

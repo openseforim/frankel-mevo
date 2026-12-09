@@ -1,0 +1,46 @@
+{
+  "1": {
+    "he": "כמה כלי",
+    "note": "Print has כמה כלי (twice, p. 132a lines 19 and 24), apparently meaning 'several Kallah scholars' (for כלאי / בני כלה) or a corruption in the printed text of Sha'arei Tzedek."
+  },
+  "2": {
+    "he": "רל\"ב ע\"ב",
+    "note": "Print has רל\"ב ע\"ב (232b), a misprint for דל\"ב ע\"ב (fol. 32b; in standard Vilna editions of Rif Kiddushin, the passage appears on 25b)."
+  },
+  "3": {
+    "he": "שנת רי\"ז",
+    "note": "Print has רי\"ז (217), apparently a defective or variant date in the printed text of the Epistle of R. Sherira Gaon (cf. 917 Seleucid = 605/606 CE, matching Frankel's statement 'in the seventh century')."
+  },
+  "4": {
+    "he": "לעיל פ\"ג ערך ר' יהושע אונייא",
+    "note": "Print has פ\"ג (ch. 3); the alphabetical entry R. Joshua Onya belongs to ch. 4 (leaf 97b)."
+  },
+  "5": {
+    "he": "שביעית (פ\"י ע\"ג)",
+    "note": "Print has פ\"י ע\"ג ('ch. 10, col. c'), omitting the leaf number (39c; the passage is in Shevi'it 10:1–2)."
+  },
+  "6": {
+    "he": "הדורות",
+    "note": "Printed הדורות ('generations'), a misprint for הדורים ('crooked places') in the allusion to Isa 45:2."
+  },
+  "7": {
+    "he": "בית אל אל במתי א\"ב",
+    "note": "Printed בית אל אל במתי א\"ב (with אל repeated and the abbreviation א\"ב unclear in the Cracow preface quotation)."
+  },
+  "8": {
+    "he": "מדות פ\"א מ\"ב ד\"ה טדיי",
+    "note": "Printed פ\"א מ\"ב (1:2) and טדיי; in standard Mishnah editions the gate Tadi (טדי) appears in Middot 1:3."
+  },
+  "9": {
+    "he": "מ\"ח שנת ט'",
+    "note": "Printed מ\"ח שנת ט'; the abbreviation מ\"ח (perhaps for Monatsschrift / MGWJ or a similar periodical, vol. 9) is unusual."
+  },
+  "10": {
+    "he": "פאה פ\"ג הל' י\"ט (י\"ז ע\"ד)",
+    "note": "Printed הל' י\"ט (halakhah 19); chapter 3 of Yerushalmi Pe'ah has only 8 halakhot in standard editions, and the passage appears in Pe'ah 3:7 (fol. 17d)."
+  },
+  "11": {
+    "he": "אביך ... רי\"ש במ' בי\"ת",
+    "note": "Printed אביך (with final kaf) and רי\"ש במ' בי\"ת (\"resh in place of bet\"), likely a print slip for כ\"ף במ' רי\"ש (or reflecting an underlying variant אביר/אויר/אביד)."
+  }
+}
