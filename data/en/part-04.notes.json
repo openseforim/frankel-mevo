@@ -28,38 +28,34 @@
     "note": "The print preserves the Venice reading ההני (for הָהַנֵּי / הָא הָנֵּי), which commentators often emend to התני (did it teach?)."
   },
   "8": {
-    "he": "קורדייקום",
-    "note": "Print has קורדייקום (with final mem) as a misprint for קורדייקוס (kordiakos)."
-  },
-  "9": {
     "he": "ליטסיי (לסטיי)",
     "note": "Frankel preserves the Venice print's metathesized spelling ליטסיי (litsai) and adds the corrected form לסטיי (listei, 'bandits') in parentheses."
   },
-  "10": {
+  "9": {
     "he": "ולמה לתנן אמ'",
     "note": "Venice print reading (in Sefaria's Yerushalmi Pe'ah 3:7: לֵינָּן אָמְרִין, 'why do we not say')."
   },
-  "11": {
+  "10": {
     "he": "להושיבו",
     "note": "Print typo for להשיבו ('to answer him')."
   },
-  "12": {
+  "11": {
     "he": "הל' א' א' ר' זעירא",
     "note": "The second א' is either an abbreviation for אמר ('said') or a print dittography after הל' א'."
   },
-  "13": {
+  "12": {
     "he": "בשב (צ\"ל בשם)",
     "note": "Frankel preserves the print misprint בשב (be-shav) and adds the correction בשם (be-shem, 'in the name of') in parentheses."
   },
-  "14": {
+  "13": {
     "he": "שם ריש פ\"ז",
     "note": "Frankel's reference 'Ibid., beginning of ch. 7' is an error; the statement of R. Yoḥanan and Resh Lakish ('even two who judged, their judgment is not a judgment') is in Yerushalmi Sanhedrin, beginning of ch. 1 (18a)."
   },
-  "15": {
+  "14": {
     "he": "גמצאת",
     "note": "Print: גמצאת (with gimel), a misprint for נמצאת ('is found')."
   },
-  "16": {
+  "15": {
     "he": "פסקי תנ\"ך",
     "note": "Print: פסקי (piskei), a misprint for פסוקי (pesukei, 'verses of Scripture')."
   }
