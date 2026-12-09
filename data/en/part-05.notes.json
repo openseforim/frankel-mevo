@@ -1,0 +1,114 @@
+{
+  "1": {
+    "he": "הליבדקם",
+    "note": "Printed הליבדקם with final mem, for הליבדקס ('a Libyan donkey/ass', cf. Greek Libydikos)."
+  },
+  "2": {
+    "he": "תי\"ט",
+    "note": "Printed תי\"ט (missing vav, for תוי\"ט, Tosafot Yom Tov)."
+  },
+  "3": {
+    "he": "ע\"ז כ\"ב",
+    "note": "Printed ע\"ז כ\"ב (22), a misprint for ע\"ז נ\"ב (Avodah Zarah 52b), as Frankel cites correctly in the next paragraph."
+  },
+  "4": {
+    "he": "במה (צ\"ל בריה)",
+    "note": "Frankel preserves the Venice Yerushalmi misprint במה and adds the correction בריה ('his son') in parentheses."
+  },
+  "5": {
+    "he": "אית (צ\"ל את)",
+    "note": "Frankel preserves the Venice Yerushalmi spelling אית and adds the correction את ('you') in parentheses."
+  },
+  "6": {
+    "he": "מותרות לבעל",
+    "note": "Printed מותרות (plural) as a misprint for מותרת ('permitted', singular), as in the following line."
+  },
+  "7": {
+    "he": "(מותרת לבעל ומותרת ליבם כצ\"ל)",
+    "note": "Frankel supplies the missing ruling in parentheses with כצ\"ל ('so it should read'), as the Venice Yerushalmi text omits the conclusion of the emended Mishnah clause."
+  },
+  "8": {
+    "he": "עיקרת",
+    "note": "Printed עיקרת (missing yod, for עיקרית, 'primary')."
+  },
+  "9": {
+    "he": "שאינו עיקר שבת",
+    "note": "Print has שאינו עיקר שבת, omitting יודע ('know'), reading literally 'who is not the essence of the Sabbath' (compare כל שאינו יודע עיקר שבת in the preceding line)."
+  },
+  "10": {
+    "he": "אמר ר' ששת",
+    "note": "Print has ר' ששת ('R. Sheshet') here, but דרב ששת ('that of Rav Sheshet') in the immediately following clause and in lines 17 and 19."
+  },
+  "11": {
+    "he": "שתחילת נפילה ניסה",
+    "note": "Print has נפילה ניסה ('falling is flight') here for Bavli Sotah 44, whereas in the parallel discussion earlier (p. 18a) Frankel cited the Mishnah as שתחילת ניסה נפילה ('the beginning of flight is falling', as also implied by the conclusion two sentences later)."
+  },
+  "12": {
+    "he": "מסקנת הש\"ס).",
+    "note": "Print closes a parenthesis here after הש\"ס, though no opening parenthesis precedes it in this paragraph (it appears to continue the parenthetical structure of the preceding paragraph or was left unmatched)."
+  },
+  "13": {
+    "he": "החליל אינה דוחה את השבת בתחלתו",
+    "note": "Print has בתחלתו ('at its beginning') after 'the Sabbath', apparently referring to the beginning of Tosefta Sukkah ch. 4 (or a misplaced/garbled word in the citation)."
+  },
+  "14": {
+    "he": "אפי' אם שם",
+    "note": "Print has אפי' אם שם ('even if there'), omitting יש ('are')."
+  },
+  "15": {
+    "he": "במגורת של דיסקום",
+    "note": "Print has דיסקום (with final mem), a misprint for דיסקוס (Diskos), and מגורת in construct form instead of מגורה ('cistern/reservoir')."
+  },
+  "16": {
+    "he": "בהלה שותק",
+    "note": "Print has בהלה שותק ('where the other party is silent'), likely a compression or misprint for כשהלה שותק (cf. Bavli Kiddushin 66a)."
+  },
+  "17": {
+    "he": "זה בפני עצמו עצמו",
+    "note": "Print has עצמו twice (dittography)."
+  },
+  "18": {
+    "he": "מ\"ב פ\"ו",
+    "note": "Print has מ\"ב פ\"ו, a metathesis/misprint for ב\"מ פ\"ו (Tosefta Kelim Bava Metzia 6)."
+  },
+  "19": {
+    "he": "של בית (צ\"ל בין ...)",
+    "note": "Print preserves בית ('of the house of') and Frankel adds the correction צ\"ל בין ('should read: among') inline in parentheses."
+  },
+  "20": {
+    "he": "בכ\"ג (צ\"ל בג')",
+    "note": "Print has בכ\"ג ('by twenty-three'), corrected inline by Frankel in parentheses to בג' ('by three')."
+  },
+  "21": {
+    "he": "שקלים פ\"ח מ\"ו",
+    "note": "Frankel writes Shekalim 8:6 (שקלים פ\"ח מ\"ו), an error for Shekalim 7:6 (as he cites on the next page, Yerushalmi Shekalim 7:7)."
+  },
+  "22": {
+    "he": "שמא יתערב זרעו בזרעו",
+    "note": "Print misprint for שמא יתערב זרעו בזרענו ('lest his seed intermingle with our seed'), as in Bavli Ketubot 28b and in the closing clause of the quotation."
+  },
+  "23": {
+    "he": "סופת (צ\"ל סופי)",
+    "note": "Frankel preserves the print misprint סופת (sofat) and adds the correction סופי (sofei, 'the end/remnants of') in parentheses."
+  },
+  "24": {
+    "he": "חוצף בצד",
+    "note": "Printed חוצף בצד (with final pe, a corruption/misprint for חוצב, 'hews/carves', and omitting האסקופה, 'the threshold', after בצד), which the Vilna Gaon emended to חוקק עוקה ('carves a hollow')."
+  },
+  "25": {
+    "he": "פאה פ\"א הל' ט\"ז ע\"ג",
+    "note": "Printed פאה פ\"א הל' ט\"ז ע\"ג ('Pe'ah 1, halakhah 16c'); הל' ('halakhah') before the Venice folio 16c (ט\"ז ע\"ג) is a print slip (or omits ד', as the passage is in Yerushalmi Pe'ah 1:4, 16c)."
+  },
+  "26": {
+    "he": "כלל ופרט (צ\"ל פרט וכלל)",
+    "note": "Frankel preserves the Venice print reading כלל ופרט ('generalization and specification') and adds the correction פרט וכלל ('specification and generalization') in parentheses."
+  },
+  "27": {
+    "he": "וחביריו (צ\"ל וחבירו ע\"ש)",
+    "note": "Frankel preserves the Venice print's plural חביריו ('his colleagues') and adds the singular correction וחבירו ('his colleague') in parentheses."
+  },
+  "28": {
+    "he": "וחביריו (וחברו) ... מחבריו (מחבירו)",
+    "note": "Frankel preserves the Venice print's plural forms חביריו and מחבריו ('his colleagues' / 'over his colleagues') and adds the singular corrections חברו and מחבירו in parentheses."
+  }
+}

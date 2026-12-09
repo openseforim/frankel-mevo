@@ -65,7 +65,7 @@ def split_spec(spec):
 def parse_pages(stems):
     """Units (('h'|'p', text)) and footnotes ((page stem, number, text)) of a run of checked pages."""
     units, notes, para = [], [], []
-    call = re.compile(r"(?<=[א-ת׳״'\")])\s?(\d{1,2})\)")
+    call = re.compile(r"(?<=[א-ת׳״'\"“”„),?!])(?<!ד')(?<!צד)(?<!דף)\s?(\d{1,2})\)")
     nonlocal_seq = [0]  # the print numbers notes per page; the reader numbers them through the part
     for spec in stems:
         stem, mode, kth = split_spec(spec)

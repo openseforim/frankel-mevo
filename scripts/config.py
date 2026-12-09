@@ -31,6 +31,9 @@ PARTS = {
     4: ("Chapter Two (part 2): The style of the Yerushalmi",
         "Idiomatic formulas and constructions of the Yerushalmi; contrasts with Bavli style; orthographic notes",
         ["p039", "p040", "p041", "p042", "p043", "p044", "p045", "p046", "p047", "p048", "p049-1"]),
+    5: ("Chapter Three (part 1): Presentation of the Mishnah and baraita",
+        "Opening of Chapter Three; Mishnah variants, the Tosefta, halakhic midrashim, and baraitot in the Yerushalmi and Bavli",
+        ["p049+1", "p050", "p051", "p052", "p053", "p054", "p055", "p056", "p057", "p058", "p059", "p060", "p061", "p062", "p063", "p064", "p065", "p066", "p067", "p068"]),
 }
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -62,7 +65,7 @@ in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-mevo", "order": 36, "kind": "translation",
         "title": "Zacharias Frankel, *Mevo ha-Yerushalmi*", "short_title": "*Mevo ha-Yerushalmi*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · foreword, Chapter One, and Chapter Two",
+        "status_label": "In progress · foreword, Chapters One–Two, and Chapter Three (part 1)",
         "start": "part-01.html", "start_label": "The author's foreword",
         "summary": "The first modern introduction to the Jerusalem Talmud, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Breslau 1870; Potsdam scan", "scan_url": "https://digital.ub.uni-potsdam.de/content/titleinfo/320753"},
