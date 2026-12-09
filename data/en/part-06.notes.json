@@ -1,0 +1,106 @@
+{
+  "1": {
+    "he": "יבמות פ\"ד ח'",
+    "note": "Printed פ\"ד ח' without מ' or הל' before ח'; in standard Mishnah editions this mishnah is Yevamot 4:9."
+  },
+  "2": {
+    "he": "מני (צ\"ל כיני)",
+    "note": "Frankel preserves the Venice Yerushalmi misprint מני and adds the correction כיני ('thus') in parentheses."
+  },
+  "3": {
+    "he": "והוא או אומר",
+    "note": "Print has או twice before אומר (dittography)."
+  },
+  "4": {
+    "he": "אלא דרוסת את",
+    "note": "Print omits איש ('of a man') after דרוסת here, though it appears in the opening quotation two lines above."
+  },
+  "5": {
+    "he": "אך יש בזה בין הבבלי והירושלמי",
+    "note": "Print omits a noun such as הפרש or חילוק ('difference') after בזה; the sense requires 'there is a difference in this between the Bavli and the Yerushalmi.'"
+  },
+  "6": {
+    "he": "לארויי",
+    "note": "Print has לארויי (missing vav, for לאורויי, 'to teach')."
+  },
+  "7": {
+    "he": "לא נחית מלהדר",
+    "note": "Literally 'does not descend from going around [seeking]'; Frankel blends לא נחית ('does not enter into') with מלהדר ('from seeking'), meaning 'does not refrain from also seeking'."
+  },
+  "8": {
+    "he": "חילוף האומר",
+    "note": "Print has האומר ('the speaker'), apparently a misprint for האמורא ('the Amora', cf. Bavli's Rav Pappa vs. Yerushalmi's R. Simeon ben Lakish)."
+  },
+  "9": {
+    "he": "וקושית כאלה",
+    "note": "Printed וקושית (missing vav before tav), a print misprint for וקושיות ('questions/objections')."
+  },
+  "10": {
+    "he": "אלא (צ\"ל שלא) מת",
+    "note": "Frankel preserves the print reading אלא ('unless/but') and adds the correction צ\"ל שלא ('should read: for he did not') inline in parentheses."
+  },
+  "11": {
+    "he": "שאפשר לו (צ\"ל שאי אפשר)",
+    "note": "Frankel preserves the print reading שאפשר לו ('possible') and adds the correction צ\"ל שאי אפשר ('should read: impossible') inline in parentheses."
+  },
+  "12": {
+    "he": "בתי\"ט",
+    "note": "Printed בתי\"ט (missing vav, for בתוי\"ט, Tosafot Yom Tov)."
+  },
+  "13": {
+    "he": "קשורה (צ\"ל קושרה)",
+    "note": "Frankel preserves the print reading קשורה ('tied') and adds the correction צ\"ל קושרה ('should read: ties it') inline in parentheses."
+  },
+  "14": {
+    "he": "אמר ר' סידור יהודה בר'",
+    "note": "Venice Yerushalmi print reading (often emended by commentators to ר' זעירא or ר' סימון ... יהודה בר'); followed by עבדין הווי ('they were occupied with')."
+  },
+  "15": {
+    "he": "כותבין וכותבין",
+    "note": "Printed כותבין וכותבין ('they write and write'), a print dittography/misprint for כותבין ונותנין ('they write and give'), as in Yerushalmi Gittin 7:1 and three lines earlier."
+  },
+  "16": {
+    "he": "מעתיק",
+    "note": "Printed מעתיק ('shifts/moves'), possibly a misprint for מעמיק ('goes deeper', cf. מעמיק יותר מהירושלמי on p. 35b)."
+  },
+  "17": {
+    "he": "ופדאן פטורין",
+    "note": "Printed פטורין ('exempt'), a print/authorial slip for חייבין ('obligated'), as in Mishnah Pe'ah 4:8 (Yerushalmi 4:5) and Challah 3:4."
+  },
+  "18": {
+    "he": "חריצי (במשנה הגי' וחצירי)",
+    "note": "Frankel preserves the Venice Yerushalmi print reading חריצי and notes the standard Mishnah reading וחצירי in parentheses."
+  },
+  "19": {
+    "he": "אמר ר' לעזר סומכוס (כצ\"ל)",
+    "note": "Frankel supplies סומכוס ('Symmachus') with כצ\"ל ('so it should read') in parentheses, emending the Venice Yerushalmi text of Yevamot 11:1."
+  },
+  "20": {
+    "he": "תפלוגתא",
+    "note": "Venice Yerushalmi Shevi'it 8:1 prints תפלוגתא (a contraction or print variant for כפלוגתא or פלוגתא, 'the dispute of')."
+  },
+  "21": {
+    "he": "ואכלה (צ\"ל ולא אכלה)",
+    "note": "Frankel preserves the Venice Yerushalmi print reading ואכלה ('and he ate it') and adds the correction ולא אכלה ('and he did not eat it') in parentheses."
+  },
+  "22": {
+    "he": "טעמו דאהן (טעמא דאהן)",
+    "note": "Frankel preserves the Venice Yerushalmi spelling טעמו דאהן and supplies the standard Aramaic form טעמא דאהן in parentheses."
+  },
+  "23": {
+    "he": "ושום תלמוד טועה",
+    "note": "Print misprint תלמוד ('Talmud') for תלמיד ('student')."
+  },
+  "24": {
+    "he": "ר' יהודה זריקן",
+    "note": "Frankel follows the Venice Yerushalmi text of Yevamot 12:3 (12:4 in Frankel's numbering), which omits ר' before זריקן (compare R. Zerikan in 12:1 and 12:6)."
+  },
+  "25": {
+    "he": "ר' אבדומא",
+    "note": "Printed אבדומא (Avdoma) here, whereas two lines above in the quotation it is spelled אבדימא (Avdima)."
+  },
+  "26": {
+    "he": "ע\"ג ע\"ד",
+    "note": "Printed ע\"ג ע\"ד (73d), a print error, as Venice Yerushalmi Kiddushin 1:5 appears around folio 60d/61a, not 73d."
+  }
+}

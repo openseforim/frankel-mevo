@@ -34,6 +34,9 @@ PARTS = {
     5: ("Chapter Three (part 1): Presentation of the Mishnah and baraita",
         "Opening of Chapter Three; Mishnah variants, the Tosefta, halakhic midrashim, and baraitot in the Yerushalmi and Bavli",
         ["p049+1", "p050", "p051", "p052", "p053", "p054", "p055", "p056", "p057", "p058", "p059", "p060", "p061", "p062", "p063", "p064", "p065", "p066", "p067", "p068"]),
+    6: ("Chapter Three (part 2): The method of study of the Yerushalmi and the Bavli",
+        "Conciseness versus dialectic; how the Yerushalmi interprets the Mishnah, handles disputes, and transmits sugyot",
+        ["p069", "p070", "p071", "p072", "p073", "p074", "p075", "p076", "p077", "p078", "p079", "p080", "p081", "p082", "p083", "p084", "p085", "p086", "p087", "p088", "p089", "p090", "p091", "p092-1"]),
 }
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -65,7 +68,7 @@ in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-mevo", "order": 36, "kind": "translation",
         "title": "Zacharias Frankel, *Mevo ha-Yerushalmi*", "short_title": "*Mevo ha-Yerushalmi*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · foreword, Chapters One–Two, and Chapter Three (part 1)",
+        "status_label": "In progress · foreword, Chapters One–Two, and Chapter Three (parts 1–2)",
         "start": "part-01.html", "start_label": "The author's foreword",
         "summary": "The first modern introduction to the Jerusalem Talmud, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Breslau 1870; Potsdam scan", "scan_url": "https://digital.ub.uni-potsdam.de/content/titleinfo/320753"},
