@@ -1,0 +1,22 @@
+{
+  "1": {
+    "he": "אגניטין",
+    "note": "Frankel prints אגניטין (following the Venice edition), a variant of ארגנטין (argentin, silver vessels/tableware)."
+  },
+  "2": {
+    "he": "לא הוו ידע",
+    "note": "Print reads ידע (singular/truncated) instead of ידעי ('they knew') as in Bavli Menachot 64b."
+  },
+  "3": {
+    "he": "בשינוי ... שינוי",
+    "note": "Printed בשינוי and שינוי (following the Venice Yerushalmi text of Kilayim 9:4, with final yod instead of vav as in שיניו, 'his teeth'); contrast שיניו in Genesis Rabbah just below."
+  },
+  "4": {
+    "he": "ואתיא כיי",
+    "note": "Printed ואתיא כיי, following the Venice Yerushalmi of Kilayim 1:7, a corruption of כר' or כדר' ('and it accords with R. Nathan')."
+  },
+  "5": {
+    "he": "ב\"ר פ\"י",
+    "note": "Printed פ\"י (section 10); the parallel dialogue between R. Ishmael b. R. Yose and Rabbi regarding the Sabbath appears in Genesis Rabbah section 11."
+  }
+}

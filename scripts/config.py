@@ -7,7 +7,7 @@ SUBTITLE = "Introduction to the Jerusalem Talmud, with an English translation pa
 EDITION = "Breslau 1870"
 SCAN_NAME = "the Potsdam scan"
 NOTES_HEAD = "Frankel's notes"
-REST = "The introduction (chapters 1–10) and the lexicon of the amoraim"
+REST = "Chapter Four (introduction, pp. 53b–55b, and closing note on names, pp. 131b–132a; the alphabetical lexicon of the amoraim, pp. 55b–131b, is deferred for now), Chapter Five (commentators, editions, and manuscripts), and the additions"
 
 # page files are the pages of the Potsdam PDF (file pNNN = PDF page NNN; page 1 is the library's cover sheet).
 # The Potsdam viewer has no stable page address that could be checked, so the link goes to the title record.
@@ -37,6 +37,15 @@ PARTS = {
     6: ("Chapter Three (part 2): The method of study of the Yerushalmi and the Bavli",
         "Conciseness versus dialectic; how the Yerushalmi interprets the Mishnah, handles disputes, and transmits sugyot",
         ["p069", "p070", "p071", "p072", "p073", "p074", "p075", "p076", "p077", "p078", "p079", "p080", "p081", "p082", "p083", "p084", "p085", "p086", "p087", "p088", "p089", "p090", "p091", "p092-1"]),
+    7: ("Chapter Three (part 3): Babylonian and Palestinian Amoraim across the two Talmuds",
+        "Babylonian and Palestinian sages cited in the other Talmud; divergence between parallel traditions; R. Dimi and the scholars who traveled west",
+        ["p092+1", "p093", "p094", "p095", "p096", "p097", "p098", "p099", "p100", "p101", "p102-1"]),
+    8: ("Chapter Three (part 4): The arrangers and arrangement of the Yerushalmi",
+        "Missing orders and tractates; whether the Yerushalmi was arranged before the Bavli; how its sugyot were redacted",
+        ["p102+1", "p103", "p104", "p105", "p106", "p107", "p108", "p109", "p110-1"]),
+    9: ("Chapter Three (part 5): Aggadot of the Yerushalmi and the Bavli",
+        "Character of Yerushalmi aggadah; medical passages, folk tales, and later midrashic expansions in Genesis Rabbah and Yalkut",
+        ["p110+1", "p111", "p112", "p113", "p114", "p115", "p116", "p117", "p118", "p119-1"]),
 }
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -60,6 +69,7 @@ INDEX_BODY = """<h2>The Hebrew text</h2>
 in gray brackets.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
 <li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
+<li><b>Scope of Chapter Four.</b> The alphabetical lexicon of the amoraim (leaves 55b–131b, letters א–ת) is deferred for now; after Chapter Four's methodological introduction (53b–55b) this edition moves to its closing note on amoraic names (131b–132a) and Chapter Five.</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -68,7 +78,7 @@ in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-mevo", "order": 36, "kind": "translation",
         "title": "Zacharias Frankel, *Mevo ha-Yerushalmi*", "short_title": "*Mevo ha-Yerushalmi*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · foreword, Chapters One–Two, and Chapter Three (parts 1–2)",
+        "status_label": "In progress · foreword and Chapters One–Three",
         "start": "part-01.html", "start_label": "The author's foreword",
         "summary": "The first modern introduction to the Jerusalem Talmud, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Breslau 1870; Potsdam scan", "scan_url": "https://digital.ub.uni-potsdam.de/content/titleinfo/320753"},

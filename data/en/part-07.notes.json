@@ -1,0 +1,22 @@
+{
+  "1": {
+    "he": "ב\"ב קמ\"ה",
+    "note": "Printed קמ\"ה (145); the passage cited appears on Bava Batra 165b (קס\"ה ע\"ב)."
+  },
+  "2": {
+    "he": "דברי ר' לעזר (לעזר הוא ט\"ס וצ\"ל דברי רבי)",
+    "note": "Frankel preserves the Venice Yerushalmi print error ר' לעזר and supplies the correction רבי ('Rabbi') in parentheses."
+  },
+  "3": {
+    "he": "לא תוכל לפדותו (צ\"ל לאוכלו וכן הגיה הגר\"א)",
+    "note": "Frankel preserves the Venice Yerushalmi print reading לפדותו ('to redeem it') and adds the correction לאוכלו ('to eat it') in parentheses."
+  },
+  "4": {
+    "he": "לא טעמא דאהן (טעמא דאהן)",
+    "note": "Frankel preserves the Venice Yerushalmi elliptical wording לא טעמא דאהן ('not the reason of this one [is the reason of that one]') and supplies the repeated phrase טעמא דאהן in parentheses."
+  },
+  "5": {
+    "he": "אינו יוצא בהן משום שמחה",
+    "note": "Print has אינו יוצא ('does not fulfill'), a misprint for יוצא ('fulfills'), as shown by Bavli Pesachim 71a and Frankel's own statement two lines below ('that he fulfills [יוצא] the obligation of rejoicing')."
+  }
+}
