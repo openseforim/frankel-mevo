@@ -60,7 +60,7 @@ def work_json():
 def parse_pages(stems):
     """Units (('h'|'p', text)) and footnotes ((page stem, number, text)) of a run of checked pages."""
     units, notes, para = [], [], []
-    call = re.compile(r"(?<=[א-ת׳״'\"“”„),?!])(?<!ד')(?<!צד)(?<!דף)\s?(\d{1,2})\)")
+    call = re.compile(r"(?<=[א-ת׳״'\"“”„.),?!])(?<!ד')(?<!צד)(?<!דף)\s?(\*|\d{1,2})\)")
     nonlocal_seq = [0]  # the print numbers notes per page; the reader numbers them through the part
     for spec in stems:
         stem, mode, kth = split_spec(spec)
@@ -100,7 +100,7 @@ def parse_pages(stems):
         cur = None
         for l in fn:
             s = l.strip()
-            m = re.match(r"^(\d+)\)\s*(.*)", s)
+            m = re.match(r"^(\*|\d+)\)\s*(.*)", s)
             if m:
                 if m.group(1) not in local:
                     if mode:  # the call is in the other half of a split page

@@ -1,0 +1,34 @@
+{
+  "1": {
+    "he": "צד 306 211",
+    "note": "Print has two page numbers side by side without punctuation (reading right-to-left: 211, 306), referring to Frankel's Darkhe ha-Mishnah (Leipzig 1859)."
+  },
+  "2": {
+    "he": "שכתתבו",
+    "note": "Print misprint for שכתבנו ('we wrote')."
+  },
+  "3": {
+    "he": "יסכון",
+    "note": "Printed יסכון ('let them dwell/move'); in Yerushalmi Yevamot 2:4 the standard text reads יסבון ('let them marry')."
+  },
+  "4": {
+    "he": "יולאז",
+    "note": "Printed יולאז (twice in this passage), apparently a print slip for יולאן (representing Greek Ἰουλὸν / Ἰουλον, 'Iulus')."
+  },
+  "5": {
+    "he": "מר רב נטרוי שמעיה",
+    "note": "Printed מר רב נטרוי שמעיה; in printed texts of the Epistle of R. Sherira Gaon, the figure appointed Gaon in place of R. Aḥa of Shabḥa is Mar Rav Natroi (Kahana), and שמעיה appears to reflect a variant or textual corruption (perhaps for 'his attendant/disciple' or a corruption of דמטי שעתיה)."
+  },
+  "6": {
+    "he": "נ\"ז ע\"ב).",
+    "note": "Print has a stray closing parenthesis after נ\"ז ע\"ב (fol. 57b) with no matching opening parenthesis."
+  },
+  "7": {
+    "he": "תיקונים.",
+    "note": "The printed index (leaves 149a–158a) is deferred in this edition; the translation resumes here with the errata on leaf 158b."
+  },
+  "8": {
+    "he": "כ\"ט ע\"ב שט\"ו של עבודה",
+    "note": "Printed כ\"ט ע\"ב (fol. 29b), a misprint in the errata for כ\"ב ע\"ב (fol. 22b), where של עבודה ('of service') actually appears and where it fits the page sequence between 21a and 24a."
+  }
+}

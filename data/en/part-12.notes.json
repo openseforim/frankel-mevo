@@ -1,0 +1,50 @@
+{
+  "1": {
+    "he": "פלטרוי",
+    "note": "Printed פלטרוי, a graphic variant or misprint for פלטרין (His palace)."
+  },
+  "2": {
+    "he": "שנת רס\"ג ... שנת רס\"ד ... שנת רס\"ג רס\"ד",
+    "note": "Printed רס\"ג and רס\"ד (5263–5264 AM, 1502–1504 CE), a typographical error in the book for רפ\"ג and רפ\"ד (5283–5284 AM, 1522–1524 CE), when Bomberg actually completed the Bavli, Mishneh Torah, and Yerushalmi."
+  },
+  "3": {
+    "he": "למספתא",
+    "note": "Printed למספתא, a typographical error for למסכתא (to tractate)."
+  },
+  "4": {
+    "he": "אמשטירלדם",
+    "note": "Printed אמשטירלדם, a typographical error for אמשטרדם (Amsterdam)."
+  },
+  "5": {
+    "he": "ושירי עדה",
+    "note": "Printed ושירי עדה, a shortened or typographical form for Sheyarei Korban (conflated with Korban ha-Edah)."
+  },
+  "6": {
+    "he": "אמשטירלדם",
+    "note": "Printed אמשטירלדם (and below אמשטירלדאם, as on p. 140b), a recurring typographical error in this text for אמשטרדם (Amsterdam)."
+  },
+  "7": {
+    "he": "ושעק פיסקי דלמר",
+    "note": "Corrupt reading in the 1710 Amsterdam edition corresponding to the Venice reading נסב פיסקי דאמ' (he took a strip of wool), with the clause about his son omitted."
+  },
+  "8": {
+    "he": "נ\"ב\"ת\"א\"",
+    "note": "Print has the four-letter acronym נ\"ב\"ת\"א\" (apparently for נבת\"א, נפשו בטוב תלין אמן, 'may his soul abide in good, Amen', or a variant of נבתו\"א)."
+  },
+  "9": {
+    "he": "סוף מ\"ק פ\"ג ע\"ג",
+    "note": "Print has פ\"ג ע\"ג ('ch. 3, col. c'), omitting the leaf number (the passage appears in Mo'ed Katan 3:7, Venice fol. 83c)."
+  },
+  "10": {
+    "he": "ר\"ל יאשיה",
+    "note": "Print has ר\"ל יאשיה ('R. L. Josiah'), a misprint for לר' יאשיה ('asked R. Josiah'; Yerushalmi Pesachim 10:1 reads R. Ze'ora asked R. Yoshiah)."
+  },
+  "11": {
+    "he": "פ\"ג שאכלו",
+    "note": "Print has פ\"ג שאכלו (lit. 'ch. 3 She-akhelu'), a typographical slip for פ' ג' שאכלו ('the chapter \"Three who ate\"', i.e., Berakhot ch. 7)."
+  },
+  "12": {
+    "he": "המאמר ח'",
+    "note": "Print has ח' ('8' or a misprint), apparently a typographical error for ה' (הנ\"ל, 'the aforementioned', or 'the' dictum of R. Abbahu)."
+  }
+}

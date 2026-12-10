@@ -7,7 +7,7 @@ SUBTITLE = "Introduction to the Jerusalem Talmud, with an English translation pa
 EDITION = "Breslau 1870"
 SCAN_NAME = "the Potsdam scan"
 NOTES_HEAD = "Frankel's notes"
-REST = "Chapter Five (part 2: printed editions and manuscripts, pp. 138b–143a), the additions (pp. 143b–148b), and the errata (p. 158b); the alphabetical lexicon of Chapter Four (pp. 55b–131b) is deferred for now"
+REST = "The alphabetical lexicon of Chapter Four (pp. 55b–131b, letters א–ת) and the printed index (pp. 149a–158a)"
 
 # page files are the pages of the Potsdam PDF (file pNNN = PDF page NNN; page 1 is the library's cover sheet).
 # The Potsdam viewer has no stable page address that could be checked, so the link goes to the title record.
@@ -52,6 +52,12 @@ PARTS = {
     11: ("Chapter Five (part 1): Commentators and textual quality of the Yerushalmi",
         "Reception among the Geonim and Rishonim; commentators on the Yerushalmi; scribal corruptions and how to emend them",
         ["p276+1", "p277", "p278", "p279", "p280", "p281", "p282", "p283", "p284", "p285", "p286", "p287", "p288", "p289-1"]),
+    12: ("Chapter Five (part 2): Printed editions and manuscripts of the Yerushalmi",
+        "The Venice, Cracow, Krotoszyn, and Zhitomir editions; the Leiden manuscript, its glosses, and the commentaries on it",
+        ["p289+1", "p290", "p291", "p292", "p293", "p294", "p295", "p296", "p297", "p298"]),
+    13: ("Additions and Errata",
+        "Addenda to the text (pp. 143b–148b) and printed errata (p. 158b); the printed index (pp. 149a–158a) is deferred",
+        ["p299", "p300", "p301", "p302", "p303", "p304", "p305", "p306", "p307", "p308", "p309", "p329"]),
 }
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -75,7 +81,7 @@ INDEX_BODY = """<h2>The Hebrew text</h2>
 in gray brackets.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
 <li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
-<li><b>Scope of Chapter Four.</b> The alphabetical lexicon of the amoraim (leaves 55b–131b, letters א–ת) is deferred for now; after Chapter Four's methodological introduction (53b–55b) this edition moves to its closing note on amoraic names (131b–132a) and Chapter Five.</li>
+<li><b>Scope of Chapter Four and Index.</b> The alphabetical lexicon of the amoraim (leaves 55b–131b, letters א–ת) and the printed index (leaves 149a–158a) are deferred for now; after Chapter Four's methodological introduction (53b–55b) this edition moves to its closing note on amoraic names (131b–132a), Chapter Five, Additions, and Errata.</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -84,7 +90,7 @@ in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-mevo", "order": 36, "kind": "translation",
         "title": "Zacharias Frankel, *Mevo ha-Yerushalmi*", "short_title": "*Mevo ha-Yerushalmi*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · foreword, Chapters One–Four (lexicon deferred), and Chapter Five (part 1)",
+        "status_label": "In progress · foreword, Chapters One–Three, Chapter Four (intro & names), Chapter Five, Additions and Errata (lexicon deferred)",
         "start": "part-01.html", "start_label": "The author's foreword",
         "summary": "The first modern introduction to the Jerusalem Talmud, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Breslau 1870; Potsdam scan", "scan_url": "https://digital.ub.uni-potsdam.de/content/titleinfo/320753"},
