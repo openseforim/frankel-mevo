@@ -29,8 +29,8 @@ text checked against the scan, an English translation paragraph by paragraph, an
   `ocr --no-segmentation --base-dir R`. Raw output for the whole book: `data/he_raw/` (not checked). The title pages,
   preface pages and some index pages came out empty or short and are still to be done.
 - **Checking:** every line compared with the scan by eye; spelling and abbreviations as printed.
-- **English:** close to the Hebrew; biblical phrases identified in [gray brackets]. The translation is by Claude
-  (Anthropic), directed and reviewed by Ezra Brand.
+- **English:** close to the Hebrew; biblical phrases identified in [gray brackets]. The translation is by Gemini (Google)
+  (Part 1 by Claude, Anthropic), directed and reviewed by Ezra Brand.
 
 ## Files
 
