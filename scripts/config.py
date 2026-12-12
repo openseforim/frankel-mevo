@@ -90,7 +90,7 @@ in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-mevo", "order": 36, "kind": "translation",
         "title": "Zacharias Frankel, *Mevo ha-Yerushalmi*", "short_title": "*Mevo ha-Yerushalmi*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · foreword, Chapters One–Three, Chapter Four (intro & names), Chapter Five, Additions and Errata (lexicon deferred)",
+        "status_label": "Complete · 13 parts (without the lexicon of Chapter Four)",
         "start": "part-01.html", "start_label": "The author's foreword",
         "summary": "The first modern introduction to the Jerusalem Talmud, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Breslau 1870; Potsdam scan", "scan_url": "https://digital.ub.uni-potsdam.de/content/titleinfo/320753"},
