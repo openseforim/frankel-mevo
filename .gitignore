@@ -8,3 +8,7 @@ data/*.png
 logs/
 __pycache__/
 LOCAL_RUN_CANCELLED.txt
+
+# built by GitHub Actions (.github/workflows/build.yml), not committed
+docs/*.html
+docs/work.json
