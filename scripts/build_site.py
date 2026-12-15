@@ -27,8 +27,7 @@ TOK = re.compile(r"\{page:(p\d{3})\}")
 PARTS = C.PARTS
 PRINTED = {}  # page file -> printed page number (filled from the checked pages' first line '@ N', if any)
 
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD = oslib.HEAD
 read_blocks, split_spec = oslib.read_blocks, oslib.split_spec
 
