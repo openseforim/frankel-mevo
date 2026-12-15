@@ -1,16 +1,17 @@
 # Zacharias Frankel, *Mevo ha-Yerushalmi*: Hebrew and English
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
-build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
-committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
-`py -3.13 -m pip install -e ../openseforim-kit`).
-
-Site: <https://openseforim.org/frankel-mevo/>
-
 Zacharias Frankel (1801–1875), first head of the Jewish Theological Seminary at Breslau, wrote *Mevo ha-Yerushalmi*
 (Breslau 1870), the first modern introduction to the Jerusalem Talmud: its origin, redaction and language, and an
 alphabetical lexicon of the amoraim of the Land of Israel. It has never been translated. This repository holds a Hebrew
 text checked against the scan, an English translation paragraph by paragraph, and the scripts that build the reader.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/frankel-mevo](https://openseforim.org/frankel-mevo/)**
+
+- **Status:** Complete · 13 parts (without the lexicon of Chapter Four)
+- **Cite:** Zacharias Frankel, *Mevo ha-Yerushalmi*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/frankel-mevo/>. DOI: [10.5281/zenodo.24559622](https://doi.org/10.5281/zenodo.24559622)
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/frankel-mevo/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -49,3 +50,10 @@ text checked against the scan, an English translation paragraph by paragraph, an
 
 Text and translation: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Hebrew original is in the
 public domain.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
