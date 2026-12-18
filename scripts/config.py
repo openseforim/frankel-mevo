@@ -65,6 +65,20 @@ Seminary at Breslau, wrote <i>Mevo ha-Yerushalmi</i> (Breslau 1870) as the first
 Talmud: its origin, redaction and language, and an alphabetical lexicon of the amoraim of the Land of Israel. It is
 still used for the sages of the Yerushalmi, and it has never been translated."""
 
+# A page spec 'p049-1' cuts at the 1st heading of the page. The print numbers the notes from 1 on each page (or
+# marks one with '*'); the reader numbers them through the part. A call: a number or '*' and ')' right after a word;
+# not a page reference "(ד' 21)", "צד 21)", "דף 21)". No Sefaria links on the citations.
+SPLIT_AT = "heading"
+FN_SEQ = "all"
+CALL_RE = r"""(?<=[א-ת׳״'"“”„.),?!])(?<!ד')(?<!צד)(?<!דף)\s?(\*|\d{1,2})\)"""
+CITE = False
+# The paragraph "About this text" at the top of each part page ({pages}, {edition}, {scan_name} are filled in).
+PART_ABOUT = """Pp. {pages} ({edition}). One row is one heading or one paragraph of the print; the author's own
+footnotes, if any, follow the text. Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
+{scan_name}, and the <b>Scan</b> button at the top shows the page beside the text. References in
+<span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks an uncertain
+rendering. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed."""
+
 BACKGROUND_BLURB = "Frankel, the Breslau seminary, and the study of the Yerushalmi."
 
 INDEX_BODY = """<h2>The Hebrew text</h2>
