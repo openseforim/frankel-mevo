@@ -9,10 +9,18 @@ abstract: "The first modern introduction to the Jerusalem Talmud, with an Englis
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/frankel-mevo/"
 repository-code: "https://github.com/openseforim/frankel-mevo"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Zacharias Frankel"
+  - "Jerusalem Talmud"
+  - "Yerushalmi"
+  - "Amoraim"
+  - "Wissenschaft des Judentums"
 doi: "10.5281/zenodo.24559622"
